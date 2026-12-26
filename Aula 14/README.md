@@ -1,19 +1,37 @@
-# 📘 Aula 14 - Desafio Final (Calculadora com PyQt6)
+# Aula 14 — Desafio Final (Calculadora com PyQt6)
 
-## 📌 Conteúdo Abordado
-Nesta aula, foi proposto o **Desafio Final** do módulo, com foco em interpretação e aprimoramento de código existente.  
-O projeto consistiu em uma **calculadora funcional desenvolvida com PyQt6**, onde foram aplicados conceitos de:
+[← Índice do Curso](../README.md) · [← Aula 13](../Aula%2013/README.md)
 
-- Criação e manipulação de **interfaces gráficas** com PyQt6.  
-- **Correção de bugs e otimização** de código legado.  
-- Implementação de **funções personalizadas** para operações matemáticas.  
-- Estruturação do código de forma **modular e reutilizável**.
+---
 
-Durante a atividade, os alunos analisaram erros de lógica, ajustaram comportamentos incorretos e aprimoraram a interação da aplicação com o usuário.
+## Objetivo
 
-## 🧠 Objetivo da Aula
-Consolidar o aprendizado prático de todo o módulo através da **análise, depuração e reconstrução** de um projeto completo.  
-Estimular a capacidade de **entendimento de código de terceiros** e aplicação de boas práticas em Python com interface visual.
+Consolidar todo o aprendizado do curso por meio da análise, depuração e reconstrução de uma calculadora funcional com interface gráfica.
 
-## ▶️ Como Executar
-1. Instale o PyQt67.
+## Conteúdo Abordado
+
+- Interface gráfica completa construída com **PyQt6**
+- Correção de bugs e organização modular de operações matemáticas
+- Leitura, manutenção e melhoria de código existente
+
+## Como Executar
+
+### Dependências desta Aula
+
+```bash
+pip install PyQt6
+```
+
+A partir da raiz do repositório (`python-course`):
+
+```bash
+python "Aula 14/desafio_final.py"
+```
+
+## Arquivos da Aula (1)
+
+- [`desafio_final.py`](./desafio_final.py)
+
+---
+
+[← Índice do Curso](../README.md) · [← Aula 13](../Aula%2013/README.md)

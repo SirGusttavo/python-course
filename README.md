@@ -1,58 +1,48 @@
-# Curso de Python Básico 🐍
+<p align="center">
+  <img src="assets/hero-python-course.svg" alt="Python Course — Trilha Prática Animada de Fundamentos ao PyQt6" width="100%" />
+</p>
 
-[![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://www.python.org/) 
-[![VS Code](https://img.shields.io/badge/Editor-VSCode-blueviolet)](https://code.visualstudio.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositório-black)](https://github.com/SirGusttavo/curso-python-basico)
-
-Este repositório reúne exercícios, exemplos e desafios do curso introdutório de Python que estudei. O objetivo é consolidar conceitos fundamentais da linguagem de forma prática e progressiva.
-
----
-
-## 📖 Índice Rápido
-
-- [📚 Conteúdo das Aulas](#-conteúdo-das-aulas)  
-- [💻 Requisitos](#-requisitos)  
-- [📂 Como usar](#-como-usar)  
+<p align="center">
+  <a href="#aulas">Aulas (01–14)</a> ·
+  <a href="#como-executar">Como Executar</a>
+</p>
 
 ---
 
-## 📚 Conteúdo das Aulas
+<p align="center">
+  <img src="assets/trilha-python-course.svg" alt="Progressão didática animada das 14 aulas" width="100%" />
+</p>
 
-| Aula | Tema                                         | Link / Descrição |
-|------|---------------------------------------------|-----------------|
-| 01   | Introdução                                  | [Aula1](./Aula%201/) - Conceitos básicos de Python e ambiente. |
-| 02   | Variáveis e Tipos de Dados                  | [Aula2](./Aula%202/) - Tipos de dados e declaração de variáveis. |
-| 03   | Operadores e Manipulação de Strings         | [Aula3](./Aula%203/) - Operadores e manipulação de textos. |
-| 04   | Estruturas Condicionais e Repetição         | [Aula4](./Aula%204/) - `if`, `else`, `elif` e loops básicos. |
-| 05   | Estruturas de Repetição Avançadas           | [Aula5](./Aula%205/) - Loops avançados e controle de iteração. |
-| 06   | Revisão de Conteúdos                        | [Aula6](./Aula%206/) - Recapitulação e exercícios práticos. |
-| 07   | Estruturas Condicionais (if, elif, else)    | [Aula7](./Aula%207/) - Aplicações práticas de condicionais. |
-| 08   | Laços Aninhados e Estruturas de Controle    | [Aula8](./Aula%208/) - Combinação de loops e condicionais. |
-| 09   | Listas, Tuplas e Dicionários                | [Aula9](./Aula%209/) - Estruturas de dados fundamentais. |
-| 10   | Automação com Python                        | [Aula10](./Aula%2010/) - Scripts para automatizar tarefas. |
-| 11   | Funções, Importação de Arquivos, Match-Case e Introdução à POO | [Aula11](./Aula%2011/) - Organização de código e conceitos de POO. |
-| 12   | Criação de Interfaces com PyQt6             | [Aula12](./Aula%2012/) - Desenvolvimento de interfaces gráficas. |
-| 13   | Correção de Bugs e Depuração                | [Aula13](./Aula%2013/) - Técnicas de debugging e boas práticas. |
-| 14   | Desafio Final                               | [Aula14](./Aula%2014/) - Calculadora completa com PyQt6. |
+## Aulas
 
----
-
-## 💻 Requisitos
-
-- Python 3.10 ou superior  
-- VS Code, PyCharm ou outro editor de sua preferência  
-- Git e terminal (opcional, mas recomendado)  
+| # | Tema | Scripts | Acesso |
+| :---: | :--- | :---: | :---: |
+| **01** | Introdução (`print`, tipos primitivos e variáveis) | 1 | [Aula 1](./Aula%201/README.md) |
+| **02** | Variáveis, Tipos e Operadores Aritméticos | 14 | [Aula 2](./Aula%202/README.md) |
+| **03** | Entrada (`input`), `type()` e Strings | 6 | [Aula 3](./Aula%203/README.md) |
+| **04** | Condicionais (`if`/`elif`/`else`), Lógicos e `while` | 16 | [Aula 4](./Aula%204/README.md) |
+| **05** | Estruturas de Repetição e Fluxo | 12 | [Aula 5](./Aula%205/README.md) |
+| **06** | Revisão de Fundamentos e Lógica | 9 | [Aula 6](./Aula%206/README.md) |
+| **07** | Aplicações Práticas de Condicionais | 15 | [Aula 7](./Aula%207/README.md) |
+| **08** | Laços Aninhados (`for`), `break` e `continue` | 2 | [Aula 8](./Aula%208/README.md) |
+| **09** | Listas, Tuplas e Dicionários | 28 | [Aula 9](./Aula%209/README.md) |
+| **10** | Automação (Twilio SMS, `dotenv` e `webbrowser`) | 1 | [Aula 10](./Aula%2010/README.md) |
+| **11** | Funções, Módulos, `match-case` e POO | 12 | [Aula 11](./Aula%2011/README.md) |
+| **12** | Interfaces Gráficas com PyQt6 | 9 | [Aula 12](./Aula%2012/README.md) |
+| **13** | Correção de Bugs e Depuração | 9 | [Aula 13](./Aula%2013/README.md) |
+| **14** | Desafio Final — Calculadora com PyQt6 | 1 | [Aula 14](./Aula%2014/README.md) |
 
 ---
 
-## 📂 Como usar
+## Como Executar
+
+**Requisitos:** Python 3.10+ · *(Extras: `pip install python-dotenv twilio` na Aula 10; `pip install PyQt6` nas Aulas 12 e 14).*
 
 ```bash
-# Clone o repositório
-git clone https://github.com/SirGusttavo/curso-python-basico.git
+git clone https://github.com/SirGusttavo/python-course.git
+cd python-course
 
-# Acesse a pasta do curso
-cd curso-python-basico
-
-# Execute os arquivos Python de acordo com a aula
-python Aula06/listas.py
+python "Aula 1/1)_cadastro_de_pessoas.py"
+python "Aula 9/lista.py"
+python "Aula 14/desafio_final.py"
+```
